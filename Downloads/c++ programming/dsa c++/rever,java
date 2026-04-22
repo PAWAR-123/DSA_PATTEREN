@@ -1,0 +1,16 @@
+public class rever{
+public static void main(){
+   String str="hello";
+   String str1="";
+   for(int i=str.length; i>0; i--){
+    str1=str1+str.charAt(i);
+   }
+   if(str.equal(str1)){
+    System.out.println("string are equals");
+
+   }else{
+    System.out.println("string are not equals");
+    
+   }
+    }
+}
